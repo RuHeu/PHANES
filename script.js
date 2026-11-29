@@ -1,3 +1,30 @@
+import { initializeApp } from
+    "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+
+import {
+    getDatabase,
+    ref,
+    set,
+    onValue,
+    serverTimestamp
+} from
+    "https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
+
+const firebaseConfig = {
+    apiKey: "AIzaSyBDUMcIYlAdUnuwdoQQ2DdqpJaZ56sodZY",
+    authDomain: "phanes-c11c0.firebaseapp.com",
+    databaseURL: "https://phanes-c11c0-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "phanes-c11c0",
+    storageBucket: "phanes-c11c0.firebasestorage.app",
+    messagingSenderId: "896689103304",
+    appId: "1:896689103304:web:4693fda97674f521dba0fd"
+};
+
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+const sharedResultRef = ref(database, "sharedDraw/latest");
+
+
 const char = [
     { name: "미탸", image: "images/character/Mitya.webp" },
     { name: "발레리", image: "images/character/Valeriy.webp" },
@@ -196,21 +223,17 @@ const resultContainer = document.getElementById("result");
 const bossResult = document.getElementById("boss-result");
 const bossName = document.getElementById("boss-name");
 const bossImage = document.getElementById("boss-image");
-function randomSelect() {
-    resultContainer.innerHTML = "";
-    const shuffledCharacters = [...char];
-    for (let i = shuffledCharacters.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [
-            shuffledCharacters[i],
-            shuffledCharacters[j]
-        ] = [
-            shuffledCharacters[j],
-            shuffledCharacters[i]
-        ];
+
+function renderResult(result) {
+    if (
+        !result ||
+        !Array.isArray(result.characters) ||
+        !result.boss
+    ) {
+        return;
     }
-    const selectedCharacters = shuffledCharacters.slice(0, 4);
-    selectedCharacters.forEach((selected) => {
+    resultContainer.innerHTML = "";
+    result.characters.forEach((selected) => {
         const card = document.createElement("div");
         card.className = "character-card";
         const name = document.createElement("h2");
@@ -224,12 +247,63 @@ function randomSelect() {
         card.appendChild(img);
         resultContainer.appendChild(card);
     });
-    const bossSelected = bos[
-        Math.floor(Math.random() * bos.length)
-    ];
     bossResult.style.display = "block";
-    bossName.textContent = bossSelected.name;
-    bossImage.src = bossSelected.image;
-    bossImage.alt = bossSelected.name;
+    bossName.textContent = result.boss.name;
+    bossImage.src = result.boss.image;
+    bossImage.alt = result.boss.name;
 }
+
+onValue(sharedResultRef, (snapshot) => {
+    const result = snapshot.val();
+    if (result) {
+        renderResult(result);
+    }
+}, (error) => {
+    console.error("Firebase 데이터 수신 오류:", error);
+});
+
+
+async function randomSelect() {
+    drawButton.disabled = true;
+    try {
+        const shuffledCharacters = [...char];
+        
+        for (
+            let i = shuffledCharacters.length - 1;
+            i > 0;
+            i--
+        ) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [
+                shuffledCharacters[i],
+                shuffledCharacters[j]
+            ] = [
+                shuffledCharacters[j],
+                shuffledCharacters[i]
+            ];
+        }
+        
+        const selectedCharacters =
+            shuffledCharacters.slice(0, 4);
+        
+        const bossSelected =
+            bos[Math.floor(Math.random() * bos.length)];
+        
+        const sharedResult = {
+            characters: selectedCharacters,
+            boss: bossSelected,
+            updatedAt: serverTimestamp()
+        };
+        
+        await set(sharedResultRef, sharedResult);
+    } catch (error) {
+        console.error("추첨 저장 오류:", error);
+        alert(
+            "추첨 결과 저장에 실패했습니다.\nFirebase 설정을 확인해 주세요."
+        );
+    } finally {
+        drawButton.disabled = false;
+    }
+}
+
 drawButton.addEventListener("click", randomSelect);
