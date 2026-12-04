@@ -55,7 +55,7 @@ button {
 .character-card {
     width: 100%;
     min-width: 0;
-    background-size: cover;
+    background-size: 110px 110px;
     background-position: center;
     background-repeat: no-repeat;
 }
