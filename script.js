@@ -235,15 +235,16 @@ function renderSharedResult(result) {
         card.className = "character-card";
 
         if (selected.tier === "3") {
-            card.style.backgroundImage =
+            imageWrapper.style.backgroundImage =
                 "url('images/UI/background/3tier.webp')";
         } else if (selected.tier === "4") {
-            card.style.backgroundImage =
-                "url('images/UI/background/4tier.webp')";
+            imageWrapper.style.backgroundImage =
+            "url('images/UI/background/4tier.webp')";
         } else if (selected.tier === "5") {
-            card.style.backgroundImage =
+            imageWrapper.style.backgroundImage =
                 "url('images/UI/background/5tier.webp')";
         }
+        
         const name = document.createElement("h2");
         name.textContent = selected.name;
 
