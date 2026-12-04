@@ -255,11 +255,9 @@ function renderSharedResult(result) {
         img.alt = selected.name;
         img.className = "character-image";
         img.loading = "lazy";
-
         imageWrapper.appendChild(img);
-
-card.appendChild(name);
-card.appendChild(imageWrapper);
+        card.appendChild(name);
+        card.appendChild(imageWrapper);
     if (result.boss) {
         bossResult.style.display = "block";
         bossName.textContent = result.boss.name;
