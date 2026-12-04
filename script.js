@@ -233,24 +233,20 @@ function renderSharedResult(result) {
     result.characters.forEach((selected) => {
         const card = document.createElement("div");
         card.className = "character-card";
-
+        const name = document.createElement("h2");
+        name.textContent = selected.name;
+        const imageWrapper = document.createElement("div");
+        imageWrapper.className = "character-image-wrapper";
         if (selected.tier === "3") {
             imageWrapper.style.backgroundImage =
                 "url('images/UI/background/3tier.webp')";
         } else if (selected.tier === "4") {
             imageWrapper.style.backgroundImage =
-            "url('images/UI/background/4tier.webp')";
+                "url('images/UI/background/4tier.webp')";
         } else if (selected.tier === "5") {
             imageWrapper.style.backgroundImage =
                 "url('images/UI/background/5tier.webp')";
         }
-        
-        const name = document.createElement("h2");
-        name.textContent = selected.name;
-
-        const imageWrapper = document.createElement("div");
-        imageWrapper.className = "character-image-wrapper";
-
         const img = document.createElement("img");
         img.src = selected.image;
         img.alt = selected.name;
@@ -259,11 +255,16 @@ function renderSharedResult(result) {
         imageWrapper.appendChild(img);
         card.appendChild(name);
         card.appendChild(imageWrapper);
+        resultContainer.appendChild(card);
+    });
+
     if (result.boss) {
         bossResult.style.display = "block";
         bossName.textContent = result.boss.name;
         bossImage.src = result.boss.image;
         bossImage.alt = result.boss.name;
+    } else {
+        bossResult.style.display = "none";
     }
 }
 
