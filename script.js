@@ -88,7 +88,7 @@ const char = [
     { name: "카베", image: "images/character/Kaveh.webp", tier: "4" },
     { name: "미카", image: "images/character/Mika.webp", tier: "4" },
     { name: "데히야", image: "images/character/Dehya.webp", tier: "5" },
-    { name: "알하이탐", image: "images/character/Alhaitham.webp, tier: "5"" },
+    { name: "알하이탐", image: "images/character/Alhaitham.webp", tier: "5" },
     { name: "요요", image: "images/character/Yaoyao.webp", tier: "4" },
     { name: "방랑자", image: "images/character/Wanderer.webp", tier: "5" },
     { name: "파루잔", image: "images/character/Faruzan.webp", tier: "4" },
