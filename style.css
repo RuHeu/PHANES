@@ -69,12 +69,13 @@ button {
 
 
 .character-image {
+    display: block;
     width: 110px;
     max-width: 100%;
     height: 110px;
     object-fit: contain;
+    margin: 0 auto;
 }
-
 
 #boss-result {
     flex: 0 0 300px;
@@ -123,6 +124,9 @@ button {
         height: 70px;
     }
     
+     .character-card {
+        background-size: 70px 70px;
+    }
     
     .character-card h2 {
         font-size: 11px;
@@ -145,5 +149,9 @@ button {
     .character-image {
         width: 90px;
         height: 90px;
+    }
+    
+    .character-card {
+        background-size: 90px 90px;
     }
 }
