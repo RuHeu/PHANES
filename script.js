@@ -26,131 +26,131 @@ const sharedResultRef = ref(database, "sharedDraw/latest");
 
 
 const char = [
-    { name: "미탸", image: "images/character/Mitya.webp" },
-    { name: "발레리", image: "images/character/Valeriy.webp" },
-    { name: "보댜니차", image: "images/character/Vodyanitsa.webp" },
-    { name: "베스나", image: "images/character/Vesna.webp" },
-    { name: "오데트", image: "images/character/Odette.webp" },
-    { name: "알료샤", image: "images/character/Alyosha.webp" },
-    { name: "산드로네", image: "images/character/Sandrone.webp" },
-    { name: "로엔", image: "images/character/Lohen.webp" },
-    { name: "니콜", image: "images/character/Nicole.webp" },
-    { name: "프루네", image: "images/character/Prune.webp" },
-    { name: "린네아", image: "images/character/Linnea.webp" },
-    { name: "바르카", image: "images/character/Varka.webp" },
-    { name: "자백", image: "images/character/Zibai.webp" },
-    { name: "일루가", image: "images/character/Illuga.webp" },
-    { name: "콜롬비나", image: "images/character/Columbina.webp" },
-    { name: "두린", image: "images/character/Durin.webp" },
-    { name: "야호다", image: "images/character/Jahoda.webp" },
-    { name: "네페르", image: "images/character/Nefer.webp" },
-    { name: "별인형 ・ 여성", image: "images/character/Manekina.webp" },
-    { name: "별인형 ・ 남성", image: "images/character/Manekin.webp" },
-    { name: "플린스", image: "images/character/Flins.webp" },
-    { name: "라우마", image: "images/character/Lauma.webp" },
-    { name: "아이노", image: "images/character/Aino.webp" },
-    { name: "이네파", image: "images/character/Ineffa.webp" },
-    { name: "스커크", image: "images/character/Skirk.webp" },
-    { name: "달리아", image: "images/character/Dahlia.webp" },
-    { name: "에스코피에", image: "images/character/Escoffier.webp" },
-    { name: "이파", image: "images/character/Ifa.webp" },
-    { name: "바레사", image: "images/character/Varesa.webp" },
-    { name: "얀사", image: "images/character/Iansan.webp" },
-    { name: "유메미즈키 미즈키", image: "images/character/Yumemizuki_Mizuki.webp" },
-    { name: "남연", image: "images/character/Lan_Yan.webp" },
-    { name: "시틀라리", image: "images/character/Citlali.webp" },
-    { name: "마비카", image: "images/character/Mavuika.webp" },
-    { name: "차스카", image: "images/character/Chasca.webp" },
-    { name: "올로룬", image: "images/character/Ororon.webp" },
-    { name: "실로닌", image: "images/character/Xilonen.webp" },
-    { name: "키니치", image: "images/character/Kinich.webp" },
-    { name: "말라니", image: "images/character/Mualani.webp" },
-    { name: "카치나", image: "images/character/Kachina.webp" },
-    { name: "에밀리", image: "images/character/Emilie.webp" },
-    { name: "시그윈", image: "images/character/Sigewinne.webp" },
-    { name: "클로린드", image: "images/character/Clorinde.webp" },
-    { name: "세토스", image: "images/character/Sethos.webp" },
-    { name: "아를레키노", image: "images/character/Arlecchino.webp" },
-    { name: "치오리", image: "images/character/Chiori.webp" },
-    { name: "한운", image: "images/character/Xianyun.webp" },
-    { name: "가명", image: "images/character/Gaming.webp" },
-    { name: "슈브르즈", image: "images/character/Chevreuse.webp" },
-    { name: "나비아", image: "images/character/Navia.webp" },
-    { name: "푸리나", image: "images/character/Furina.webp" },
-    { name: "샤를로트", image: "images/character/Charlotte.webp" },
-    { name: "라이오슬리", image: "images/character/Wriothesley.webp" },
-    { name: "느비예트", image: "images/character/Neuvillette.webp" },
-    { name: "프레미네", image: "images/character/Freminet.webp" },
-    { name: "리니", image: "images/character/Lyney.webp" },
-    { name: "리넷", image: "images/character/Lynette.webp" },
-    { name: "키라라", image: "images/character/Kirara.webp" },
-    { name: "백출", image: "images/character/Baizhu.webp" },
-    { name: "카베", image: "images/character/Kaveh.webp" },
-    { name: "미카", image: "images/character/Mika.webp" },
-    { name: "데히야", image: "images/character/Dehya.webp" },
-    { name: "알하이탐", image: "images/character/Alhaitham.webp" },
-    { name: "요요", image: "images/character/Yaoyao.webp" },
-    { name: "방랑자", image: "images/character/Wanderer.webp" },
-    { name: "파루잔", image: "images/character/Faruzan.webp" },
-    { name: "레일라", image: "images/character/Layla.webp" },
-    { name: "나히다", image: "images/character/Nahida.webp" },
-    { name: "닐루", image: "images/character/Nilou.webp" },
-    { name: "사이노", image: "images/character/Cyno.webp" },
-    { name: "캔디스", image: "images/character/Candace.webp" },
-    { name: "도리", image: "images/character/Dori.webp" },
-    { name: "타이나리", image: "images/character/Tighnari.webp" },
-    { name: "콜레이", image: "images/character/Collei.webp" },
+    { name: "미탸", image: "images/character/Mitya.webp", tier: "5" },
+    { name: "발레리", image: "images/character/Valeriy.webp", tier: "4" },
+    { name: "보댜니차", image: "images/character/Vodyanitsa.webp", tier: "5" },
+    { name: "베스나", image: "images/character/Vesna.webp", tier: "5" },
+    { name: "오데트", image: "images/character/Odette.webp", tier: "5" },
+    { name: "알료샤", image: "images/character/Alyosha.webp", tier: "4" },
+    { name: "산드로네", image: "images/character/Sandrone.webp", tier: "5" },
+    { name: "로엔", image: "images/character/Lohen.webp", tier: "5" },
+    { name: "니콜", image: "images/character/Nicole.webp", tier: "5" },
+    { name: "프루네", image: "images/character/Prune.webp", tier: "4" },
+    { name: "린네아", image: "images/character/Linnea.webp", tier: "5" },
+    { name: "바르카", image: "images/character/Varka.webp", tier: "5" },
+    { name: "자백", image: "images/character/Zibai.webp", tier: "5" },
+    { name: "일루가", image: "images/character/Illuga.webp", tier: "4" },
+    { name: "콜롬비나", image: "images/character/Columbina.webp", tier: "5" },
+    { name: "두린", image: "images/character/Durin.webp", tier: "5" },
+    { name: "야호다", image: "images/character/Jahoda.webp", tier: "4" },
+    { name: "네페르", image: "images/character/Nefer.webp", tier: "5" },
+    { name: "별인형 ・ 여성", image: "images/character/Manekina.webp", tier: "3" },
+    { name: "별인형 ・ 남성", image: "images/character/Manekin.webp", tier: "3" },
+    { name: "플린스", image: "images/character/Flins.webp", tier: "5" },
+    { name: "라우마", image: "images/character/Lauma.webp", tier: "5" },
+    { name: "아이노", image: "images/character/Aino.webp", tier: "4" },
+    { name: "이네파", image: "images/character/Ineffa.webp", tier: "5" },
+    { name: "스커크", image: "images/character/Skirk.webp", tier: "5" },
+    { name: "달리아", image: "images/character/Dahlia.webp", tier: "4" },
+    { name: "에스코피에", image: "images/character/Escoffier.webp", tier: "5" },
+    { name: "이파", image: "images/character/Ifa.webp", tier: "4" },
+    { name: "바레사", image: "images/character/Varesa.webp", tier: "5" },
+    { name: "얀사", image: "images/character/Iansan.webp", tier: "4" },
+    { name: "유메미즈키 미즈키", image: "images/character/Yumemizuki_Mizuki.webp", tier: "5" },
+    { name: "남연", image: "images/character/Lan_Yan.webp", tier: "4" },
+    { name: "시틀라리", image: "images/character/Citlali.webp", tier: "5" },
+    { name: "마비카", image: "images/character/Mavuika.webp", tier: "5" },
+    { name: "차스카", image: "images/character/Chasca.webp", tier: "5" },
+    { name: "올로룬", image: "images/character/Ororon.webp", tier: "4" },
+    { name: "실로닌", image: "images/character/Xilonen.webp", tier: "5" },
+    { name: "키니치", image: "images/character/Kinich.webp", tier: "5" },
+    { name: "말라니", image: "images/character/Mualani.webp", tier: "5" },
+    { name: "카치나", image: "images/character/Kachina.webp", tier: "4" },
+    { name: "에밀리", image: "images/character/Emilie.webp", tier: "5" },
+    { name: "시그윈", image: "images/character/Sigewinne.webp", tier: "5" },
+    { name: "클로린드", image: "images/character/Clorinde.webp", tier: "5" },
+    { name: "세토스", image: "images/character/Sethos.webp", tier: "4" },
+    { name: "아를레키노", image: "images/character/Arlecchino.webp", tier: "5" },
+    { name: "치오리", image: "images/character/Chiori.webp", tier: "5" },
+    { name: "한운", image: "images/character/Xianyun.webp", tier: "5" },
+    { name: "가명", image: "images/character/Gaming.webp", tier: "4" },
+    { name: "슈브르즈", image: "images/character/Chevreuse.webp", tier: "4" },
+    { name: "나비아", image: "images/character/Navia.webp", tier: "5" },
+    { name: "푸리나", image: "images/character/Furina.webp", tier: "5" },
+    { name: "샤를로트", image: "images/character/Charlotte.webp", tier: "4" },
+    { name: "라이오슬리", image: "images/character/Wriothesley.webp", tier: "5" },
+    { name: "느비예트", image: "images/character/Neuvillette.webp", tier: "5" },
+    { name: "프레미네", image: "images/character/Freminet.webp", tier: "4" },
+    { name: "리니", image: "images/character/Lyney.webp", tier: "5" },
+    { name: "리넷", image: "images/character/Lynette.webp", tier: "4" },
+    { name: "키라라", image: "images/character/Kirara.webp", tier: "4" },
+    { name: "백출", image: "images/character/Baizhu.webp", tier: "5" },
+    { name: "카베", image: "images/character/Kaveh.webp", tier: "4" },
+    { name: "미카", image: "images/character/Mika.webp", tier: "4" },
+    { name: "데히야", image: "images/character/Dehya.webp", tier: "5" },
+    { name: "알하이탐", image: "images/character/Alhaitham.webp, tier: "5"" },
+    { name: "요요", image: "images/character/Yaoyao.webp", tier: "4" },
+    { name: "방랑자", image: "images/character/Wanderer.webp", tier: "5" },
+    { name: "파루잔", image: "images/character/Faruzan.webp", tier: "4" },
+    { name: "레일라", image: "images/character/Layla.webp", tier: "4" },
+    { name: "나히다", image: "images/character/Nahida.webp", tier: "5" },
+    { name: "닐루", image: "images/character/Nilou.webp" , tier: "5"},
+    { name: "사이노", image: "images/character/Cyno.webp", tier: "5" },
+    { name: "캔디스", image: "images/character/Candace.webp", tier: "4" },
+    { name: "도리", image: "images/character/Dori.webp", tier: "4" },
+    { name: "타이나리", image: "images/character/Tighnari.webp", tier: "5" },
+    { name: "콜레이", image: "images/character/Collei.webp", tier: "4" },
     { name: "시카노인 헤이조", image: "images/character/Shikanoin_Heizou.webp" },
-    { name: "쿠키 시노부", image: "images/character/Kuki_Shinobu.webp" },
-    { name: "야란", image: "images/character/Yelan.webp" },
-    { name: "카미사토 아야토", image: "images/character/Kamisato_Ayato.webp" },
-    { name: "야에 미코", image: "images/character/Yae_Miko.webp" },
-    { name: "신학", image: "images/character/Shenhe.webp" },
-    { name: "운근", image: "images/character/Yun_Jin.webp" },
-    { name: "아라타키 이토", image: "images/character/Arataki_Itto.webp" },
-    { name: "고로", image: "images/character/Gorou.webp" },
-    { name: "토마", image: "images/character/Thoma.webp" },
-    { name: "산고노미야 코코미", image: "images/character/Sangonomiya_Kokomi.webp" },
-    { name: "라이덴 쇼군", image: "images/character/Raiden_Shogun.webp" },
-    { name: "쿠죠 사라", image: "images/character/Kujou_Sara.webp" },
-    { name: "에일로이", image: "images/character/Aloy.webp" },
-    { name: "요이미야", image: "images/character/Yoimiya.webp" },
-    { name: "사유", image: "images/character/Sayu.webp" },
-    { name: "카미사토 아야카", image: "images/character/Kamisato_Ayaka.webp" },
-    { name: "카에데하라 카즈하", image: "images/character/Kaedehara_Kazuha.webp" },
-    { name: "유라", image: "images/character/Eula.webp" },
-    { name: "연비", image: "images/character/Yanfei.webp" },
-    { name: "로자리아", image: "images/character/Rosaria.webp" },
-    { name: "호두", image: "images/character/Hu_Tao.webp" },
-    { name: "소", image: "images/character/Xiao.webp" },
-    { name: "감우", image: "images/character/Ganyu.webp" },
-    { name: "알베도", image: "images/character/Albedo.webp" },
-    { name: "종려", image: "images/character/Zhongli.webp" },
-    { name: "신염", image: "images/character/Xinyan.webp" },
-    { name: "타르탈리아", image: "images/character/Tartaglia.webp" },
-    { name: "디오나", image: "images/character/Diona.webp" },
-    { name: "클레", image: "images/character/Klee.webp" },
-    { name: "벤티", image: "images/character/Venti.webp" },
-    { name: "각청", image: "images/character/Keqing.webp" },
-    { name: "모나", image: "images/character/Mona.webp" },
-    { name: "치치", image: "images/character/Qiqi.webp" },
-    { name: "다이루크", image: "images/character/Diluc.webp" },
-    { name: "진", image: "images/character/Jean.webp" },
-    { name: "설탕", image: "images/character/Sucrose.webp" },
-    { name: "중운", image: "images/character/Chongyun.webp" },
-    { name: "노엘", image: "images/character/Noelle.webp" },
-    { name: "베넷", image: "images/character/Bennett.webp" },
-    { name: "피슬", image: "images/character/Fischl.webp" },
-    { name: "응광", image: "images/character/Ningguang.webp" },
-    { name: "행추", image: "images/character/Xingqiu.webp" },
-    { name: "북두", image: "images/character/Beidou.webp" },
-    { name: "향릉", image: "images/character/Xiangling.webp" },
-    { name: "레이저", image: "images/character/Razor.webp" },
-    { name: "바바라", image: "images/character/Barbara.webp" },
-    { name: "리사", image: "images/character/Lisa.webp" },
-    { name: "케이아", image: "images/character/Kaeya.webp" },
-    { name: "엠버", image: "images/character/Amber.webp" },
-    { name: "여행자", image: "images/character/Traveler.webp" }
+    { name: "쿠키 시노부", image: "images/character/Kuki_Shinobu.webp", tier: "4" },
+    { name: "야란", image: "images/character/Yelan.webp", tier: "5" },
+    { name: "카미사토 아야토", image: "images/character/Kamisato_Ayato.webp", tier: "5" },
+    { name: "야에 미코", image: "images/character/Yae_Miko.webp", tier: "5" },
+    { name: "신학", image: "images/character/Shenhe.webp", tier: "5" },
+    { name: "운근", image: "images/character/Yun_Jin.webp", tier: "4" },
+    { name: "아라타키 이토", image: "images/character/Arataki_Itto.webp", tier: "4" },
+    { name: "고로", image: "images/character/Gorou.webp", tier: "4" },
+    { name: "토마", image: "images/character/Thoma.webp", tier: "4" },
+    { name: "산고노미야 코코미", image: "images/character/Sangonomiya_Kokomi.webp", tier: "5" },
+    { name: "라이덴 쇼군", image: "images/character/Raiden_Shogun.webp", tier: "5" },
+    { name: "쿠죠 사라", image: "images/character/Kujou_Sara.webp", tier: "4" },
+    { name: "에일로이", image: "images/character/Aloy.webp", tier: "3" },
+    { name: "요이미야", image: "images/character/Yoimiya.webp", tier: "5" },
+    { name: "사유", image: "images/character/Sayu.webp", tier: "4" },
+    { name: "카미사토 아야카", image: "images/character/Kamisato_Ayaka.webp", tier: "5" },
+    { name: "카에데하라 카즈하", image: "images/character/Kaedehara_Kazuha.webp", tier: "5" },
+    { name: "유라", image: "images/character/Eula.webp", tier: "5" },
+    { name: "연비", image: "images/character/Yanfei.webp", tier: "4" },
+    { name: "로자리아", image: "images/character/Rosaria.webp", tier: "4" },
+    { name: "호두", image: "images/character/Hu_Tao.webp", tier: "5" },
+    { name: "소", image: "images/character/Xiao.webp", tier: "5" },
+    { name: "감우", image: "images/character/Ganyu.webp", tier: "5" },
+    { name: "알베도", image: "images/character/Albedo.webp", tier: "5" },
+    { name: "종려", image: "images/character/Zhongli.webp", tier: "5" },
+    { name: "신염", image: "images/character/Xinyan.webp", tier: "4" },
+    { name: "타르탈리아", image: "images/character/Tartaglia.webp", tier: "5" },
+    { name: "디오나", image: "images/character/Diona.webp", tier: "4" },
+    { name: "클레", image: "images/character/Klee.webp", tier: "5" },
+    { name: "벤티", image: "images/character/Venti.webp", tier: "5" },
+    { name: "각청", image: "images/character/Keqing.webp", tier: "5" },
+    { name: "모나", image: "images/character/Mona.webp", tier: "5" },
+    { name: "치치", image: "images/character/Qiqi.webp", tier: "5" },
+    { name: "다이루크", image: "images/character/Diluc.webp", tier: "5" },
+    { name: "진", image: "images/character/Jean.webp", tier: "5" },
+    { name: "설탕", image: "images/character/Sucrose.webp", tier: "4" },
+    { name: "중운", image: "images/character/Chongyun.webp", tier: "4" },
+    { name: "노엘", image: "images/character/Noelle.webp", tier: "4" },
+    { name: "베넷", image: "images/character/Bennett.webp", tier: "4" },
+    { name: "피슬", image: "images/character/Fischl.webp", tier: "4" },
+    { name: "응광", image: "images/character/Ningguang.webp", tier: "4" },
+    { name: "행추", image: "images/character/Xingqiu.webp", tier: "4" },
+    { name: "북두", image: "images/character/Beidou.webp", tier: "4" },
+    { name: "향릉", image: "images/character/Xiangling.webp", tier: "4" },
+    { name: "레이저", image: "images/character/Razor.webp", tier: "4" },
+    { name: "바바라", image: "images/character/Barbara.webp", tier: "4" },
+    { name: "리사", image: "images/character/Lisa.webp", tier: "4" },
+    { name: "케이아", image: "images/character/Kaeya.webp", tier: "4" },
+    { name: "엠버", image: "images/character/Amber.webp", tier: "4" },
+    { name: "여행자", image: "images/character/Traveler.webp", tier: "5" }
 ];
 
 const bos = [
@@ -224,42 +224,33 @@ const bossResult = document.getElementById("boss-result");
 const bossName = document.getElementById("boss-name");
 const bossImage = document.getElementById("boss-image");
 
-function renderResult(result) {
-    if (
-        !result ||
-        !Array.isArray(result.characters) ||
-        !result.boss
-    ) {
-        return;
+result.characters.forEach((selected) => {
+    const card = document.createElement("div");
+    card.className = "character-card";
+    
+    if (selected.tier === 3) {
+        card.style.backgroundImage =
+            "url('images/UI/Background/3tier.webp')";
+    } else if (selected.tier === 4) {
+        card.style.backgroundImage =
+            "url('images/UI/Background/4tier.webp')";
+    } else if (selected.tier === 5) {
+        card.style.backgroundImage =
+            "url('images/UI/background/5tier.webp')";
     }
-    resultContainer.innerHTML = "";
-    result.characters.forEach((selected) => {
-        const card = document.createElement("div");
-        card.className = "character-card";
-        const name = document.createElement("h2");
-        name.textContent = selected.name;
-        const img = document.createElement("img");
-        img.src = selected.image;
-        img.alt = selected.name;
-        img.className = "character-image";
-        img.loading = "lazy";
-        card.appendChild(name);
-        card.appendChild(img);
-        resultContainer.appendChild(card);
-    });
-    bossResult.style.display = "block";
-    bossName.textContent = result.boss.name;
-    bossImage.src = result.boss.image;
-    bossImage.alt = result.boss.name;
-}
 
-onValue(sharedResultRef, (snapshot) => {
-    const result = snapshot.val();
-    if (result) {
-        renderResult(result);
-    }
-}, (error) => {
-    console.error("Firebase 데이터 수신 오류:", error);
+    const name = document.createElement("h2");
+    name.textContent = selected.name;
+
+    const img = document.createElement("img");
+    img.src = selected.image;
+    img.alt = selected.name;
+    img.className = "character-image";
+    img.loading = "lazy";
+
+    card.appendChild(name);
+    card.appendChild(img);
+    resultContainer.appendChild(card);
 });
 
 
