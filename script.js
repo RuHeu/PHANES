@@ -11,13 +11,13 @@ import {
     "https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBDUMcIYlAdUnuwdoQQ2DdqpJaZ56sodZY",
-    authDomain: "phanes-c11c0.firebaseapp.com",
-    databaseURL: "https://phanes-c11c0-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "phanes-c11c0",
-    storageBucket: "phanes-c11c0.firebasestorage.app",
-    messagingSenderId: "896689103304",
-    appId: "1:896689103304:web:4693fda97674f521dba0fd"
+    apiKey: "AIzaSyA7Zp34JTAOvJYJMrt2kd2l02xu8PGbImc",
+    authDomain: "phanes-f2dc1.firebaseapp.com",
+    databaseURL: "https://phanes-f2dc1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "phanes-f2dc1",
+    storageBucket: "phanes-f2dc1.firebasestorage.app",
+    messagingSenderId: "610075659476",
+    appId: "1:610075659476:web:b7c375927c6dbe70b43f41"
 };
 
 const app = initializeApp(firebaseConfig);
