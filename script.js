@@ -224,17 +224,17 @@ const bossResult = document.getElementById("boss-result");
 const bossName = document.getElementById("boss-name");
 const bossImage = document.getElementById("boss-image");
 
-result.characters.forEach((selected) => {
+sulret.characters.forEach((selected) => {
     const card = document.createElement("div");
     card.className = "character-card";
     
-    if (selected.tier === 3) {
+    if (selected.tier === "3") {
         card.style.backgroundImage =
             "url('images/UI/background/3tier.webp')";
-    } else if (selected.tier === 4) {
+    } else if (selected.tier === "4") {
         card.style.backgroundImage =
             "url('images/UI/background/4tier.webp')";
-    } else if (selected.tier === 5) {
+    } else if (selected.tier === "5") {
         card.style.backgroundImage =
             "url('images/UI/background/5tier.webp')";
     }
