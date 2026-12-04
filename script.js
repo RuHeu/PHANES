@@ -224,34 +224,55 @@ const bossResult = document.getElementById("boss-result");
 const bossName = document.getElementById("boss-name");
 const bossImage = document.getElementById("boss-image");
 
-sulret.characters.forEach((selected) => {
-    const card = document.createElement("div");
-    card.className = "character-card";
-    
-    if (selected.tier === "3") {
-        card.style.backgroundImage =
-            "url('images/UI/background/3tier.webp')";
-    } else if (selected.tier === "4") {
-        card.style.backgroundImage =
-            "url('images/UI/background/4tier.webp')";
-    } else if (selected.tier === "5") {
-        card.style.backgroundImage =
-            "url('images/UI/background/5tier.webp')";
+function renderSharedResult(result) {
+    resultContainer.innerHTML = "";
+
+    if (!result || !Array.isArray(result.characters)) {
+        return;
     }
+    result.characters.forEach((selected) => {
+        const card = document.createElement("div");
+        card.className = "character-card";
 
-    const name = document.createElement("h2");
-    name.textContent = selected.name;
+        if (selected.tier === "3") {
+            card.style.backgroundImage =
+                "url('images/UI/background/3tier.webp')";
+        } else if (selected.tier === "4") {
+            card.style.backgroundImage =
+                "url('images/UI/background/4tier.webp')";
+        } else if (selected.tier === "5") {
+            card.style.backgroundImage =
+                "url('images/UI/background/5tier.webp')";
+        }
+        const name = document.createElement("h2");
+        name.textContent = selected.name;
+        const img = document.createElement("img");
+        img.src = selected.image;
+        img.alt = selected.name;
+        img.className = "character-image";
+        img.loading = "lazy";
+        card.appendChild(name);
+        card.appendChild(img);
+        resultContainer.appendChild(card);
+    });
 
-    const img = document.createElement("img");
-    img.src = selected.image;
-    img.alt = selected.name;
-    img.className = "character-image";
-    img.loading = "lazy";
+    if (result.boss) {
+        bossName.textContent = result.boss.name;
+        bossImage.src = result.boss.image;
+        bossImage.alt = result.boss.name;
+    }
+}
 
-    card.appendChild(name);
-    card.appendChild(img);
-    resultContainer.appendChild(card);
-});
+onValue(
+    sharedResultRef,
+    (snapshot) => {
+        const result = snapshot.val();
+        renderSharedResult(result);
+    },
+    (error) => {
+        console.error("Firebase 결과 불러오기 오류:", error);
+    }
+);
 
 
 async function randomSelect() {
