@@ -246,16 +246,20 @@ function renderSharedResult(result) {
         }
         const name = document.createElement("h2");
         name.textContent = selected.name;
+
+        const imageWrapper = document.createElement("div");
+        imageWrapper.className = "character-image-wrapper";
+
         const img = document.createElement("img");
         img.src = selected.image;
         img.alt = selected.name;
         img.className = "character-image";
         img.loading = "lazy";
-        card.appendChild(name);
-        card.appendChild(img);
-        resultContainer.appendChild(card);
-    });
 
+        imageWrapper.appendChild(img);
+
+card.appendChild(name);
+card.appendChild(imageWrapper);
     if (result.boss) {
         bossResult.style.display = "block";
         bossName.textContent = result.boss.name;
