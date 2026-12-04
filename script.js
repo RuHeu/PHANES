@@ -257,6 +257,7 @@ function renderSharedResult(result) {
     });
 
     if (result.boss) {
+        bossResult.style.display = "block";
         bossName.textContent = result.boss.name;
         bossImage.src = result.boss.image;
         bossImage.alt = result.boss.name;
