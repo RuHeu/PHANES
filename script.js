@@ -230,10 +230,10 @@ result.characters.forEach((selected) => {
     
     if (selected.tier === 3) {
         card.style.backgroundImage =
-            "url('images/UI/Background/3tier.webp')";
+            "url('images/UI/background/3tier.webp')";
     } else if (selected.tier === 4) {
         card.style.backgroundImage =
-            "url('images/UI/Background/4tier.webp')";
+            "url('images/UI/background/4tier.webp')";
     } else if (selected.tier === 5) {
         card.style.backgroundImage =
             "url('images/UI/background/5tier.webp')";
