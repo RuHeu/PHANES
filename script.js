@@ -11,13 +11,13 @@ import {
     "https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
 
 const firebaseConfig = {
-    apiKey: "AIzaSyBDUMcIYlAdUnuwdoQQ2DdqpJaZ56sodZY",
-    authDomain: "phanes-c11c0.firebaseapp.com",
-    databaseURL: "https://phanes-c11c0-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "phanes-c11c0",
-    storageBucket: "phanes-c11c0.firebasestorage.app",
-    messagingSenderId: "896689103304",
-    appId: "1:896689103304:web:4693fda97674f521dba0fd"
+    apiKey: "AIzaSyA7Zp34JTAOvJYJMrt2kd2l02xu8PGbImc",
+    authDomain: "phanes-f2dc1.firebaseapp.com",
+    databaseURL: "https://phanes-f2dc1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "phanes-f2dc1",
+    storageBucket: "phanes-f2dc1.firebasestorage.app",
+    messagingSenderId: "610075659476",
+    appId: "1:610075659476:web:b7c375927c6dbe70b43f41"
 };
 
 const app = initializeApp(firebaseConfig);
@@ -88,7 +88,7 @@ const char = [
     { name: "카베", image: "images/character/Kaveh.webp", tier: "4" },
     { name: "미카", image: "images/character/Mika.webp", tier: "4" },
     { name: "데히야", image: "images/character/Dehya.webp", tier: "5" },
-    { name: "알하이탐", image: "images/character/Alhaitham.webp, tier: "5"" },
+    { name: "알하이탐", image: "images/character/Alhaitham.webp", tier: "5" },
     { name: "요요", image: "images/character/Yaoyao.webp", tier: "4" },
     { name: "방랑자", image: "images/character/Wanderer.webp", tier: "5" },
     { name: "파루잔", image: "images/character/Faruzan.webp", tier: "4" },
@@ -224,34 +224,60 @@ const bossResult = document.getElementById("boss-result");
 const bossName = document.getElementById("boss-name");
 const bossImage = document.getElementById("boss-image");
 
-result.characters.forEach((selected) => {
-    const card = document.createElement("div");
-    card.className = "character-card";
-    
-    if (selected.tier === 3) {
-        card.style.backgroundImage =
-            "url('images/UI/Background/3tier.webp')";
-    } else if (selected.tier === 4) {
-        card.style.backgroundImage =
-            "url('images/UI/Background/4tier.webp')";
-    } else if (selected.tier === 5) {
-        card.style.backgroundImage =
-            "url('images/UI/background/5tier.webp')";
+function renderSharedResult(result) {
+    resultContainer.innerHTML = "";
+
+    if (!result || !Array.isArray(result.characters)) {
+        return;
     }
+    result.characters.forEach((selected) => {
+        const card = document.createElement("div");
+        card.className = "character-card";
+        const name = document.createElement("h2");
+        name.textContent = selected.name;
+        const imageWrapper = document.createElement("div");
+        imageWrapper.className = "character-image-wrapper";
+        if (selected.tier === "3") {
+            imageWrapper.style.backgroundImage =
+                "url('images/UI/background/3tier.webp')";
+        } else if (selected.tier === "4") {
+            imageWrapper.style.backgroundImage =
+                "url('images/UI/background/4tier.webp')";
+        } else if (selected.tier === "5") {
+            imageWrapper.style.backgroundImage =
+                "url('images/UI/background/5tier.webp')";
+        }
+        const img = document.createElement("img");
+        img.src = selected.image;
+        img.alt = selected.name;
+        img.className = "character-image";
+        img.loading = "lazy";
+        imageWrapper.appendChild(img);
+        card.appendChild(name);
+        card.appendChild(imageWrapper);
+        resultContainer.appendChild(card);
+    });
 
-    const name = document.createElement("h2");
-    name.textContent = selected.name;
+    if (result.boss) {
+        bossResult.style.display = "block";
+        bossName.textContent = result.boss.name;
+        bossImage.src = result.boss.image;
+        bossImage.alt = result.boss.name;
+    } else {
+        bossResult.style.display = "none";
+    }
+}
 
-    const img = document.createElement("img");
-    img.src = selected.image;
-    img.alt = selected.name;
-    img.className = "character-image";
-    img.loading = "lazy";
-
-    card.appendChild(name);
-    card.appendChild(img);
-    resultContainer.appendChild(card);
-});
+onValue(
+    sharedResultRef,
+    (snapshot) => {
+        const result = snapshot.val();
+        renderSharedResult(result);
+    },
+    (error) => {
+        console.error("Firebase 결과 불러오기 오류:", error);
+    }
+);
 
 
 async function randomSelect() {

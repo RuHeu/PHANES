@@ -55,11 +55,7 @@ button {
 .character-card {
     width: 100%;
     min-width: 0;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
 }
-
 
 .character-card h2 {
     font-size: 15px;
@@ -67,14 +63,21 @@ button {
     overflow-wrap: anywhere;
 }
 
-
-.character-image {
+.character-image-wrapper {
     width: 110px;
-    max-width: 100%;
     height: 110px;
-    object-fit: contain;
+    margin: 0 auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
 }
 
+.character-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 
 #boss-result {
     flex: 0 0 300px;
@@ -123,7 +126,11 @@ button {
         height: 70px;
     }
     
-    
+     .character-image-wrapper {
+        width: 70px;
+        height: 70px;
+    }
+
     .character-card h2 {
         font-size: 11px;
     }
@@ -143,6 +150,11 @@ button {
     }
 
     .character-image {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .character-image-wrapper {
         width: 90px;
         height: 90px;
     }
