@@ -26,6 +26,8 @@ const sharedResultRef = ref(database, "sharedDraw/latest");
 
 
 const char = [
+    { name: "아나스타샤", image: "images/character/Anastasya.webp", tier: "5" },
+    { name: "다니카", image: "images/character/Danica.webp", tier: "5" },
     { name: "미탸", image: "images/character/Mitya.webp", tier: "5" },
     { name: "발레리", image: "images/character/Valeriy.webp", tier: "4" },
     { name: "보댜니차", image: "images/character/Vodyanitsa.webp", tier: "5" },
@@ -215,7 +217,9 @@ const bos = [
     { name: "불멸의 부산물", image: "images/boss/Immortal_Construct.webp" },
     { name: "날개 사자 키메라", image: "images/boss/Chimeric_Winged_Lion.webp" },
     { name: "방랑하는 눈의 수호자", image: "images/boss/Guardian_Blade_of_Drifting_Snow.webp" },
-    { name: "고래 닻잡이", image: "images/boss/Wavebinder.webp" }
+    { name: "고래 닻잡이", image: "images/boss/Wavebinder.webp" },
+    { name: "불가사리 키메라", image: "images/boss/Chimeric_Shellspinner.webp" },
+    { name: "메타트론", image: "images/boss/Metatron.webp" }
 ];
 
 const drawButton = document.getElementById("draw-button");
