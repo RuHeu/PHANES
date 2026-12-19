@@ -102,7 +102,7 @@ const char = [
     { name: "도리", image: "images/character/Dori.webp", tier: "4" },
     { name: "타이나리", image: "images/character/Tighnari.webp", tier: "5" },
     { name: "콜레이", image: "images/character/Collei.webp", tier: "4" },
-    { name: "시카노인 헤이조", image: "images/character/Shikanoin_Heizou.webp" },
+    { name: "시카노인 헤이조", image: "images/character/Shikanoin_Heizou.webp", tier: "4" },
     { name: "쿠키 시노부", image: "images/character/Kuki_Shinobu.webp", tier: "4" },
     { name: "야란", image: "images/character/Yelan.webp", tier: "5" },
     { name: "카미사토 아야토", image: "images/character/Kamisato_Ayato.webp", tier: "5" },
