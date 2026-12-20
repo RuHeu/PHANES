@@ -109,7 +109,7 @@ const char = [
     { name: "야에 미코", image: "images/character/Yae_Miko.webp", tier: "5" },
     { name: "신학", image: "images/character/Shenhe.webp", tier: "5" },
     { name: "운근", image: "images/character/Yun_Jin.webp", tier: "4" },
-    { name: "아라타키 이토", image: "images/character/Arataki_Itto.webp", tier: "4" },
+    { name: "아라타키 이토", image: "images/character/Arataki_Itto.webp", tier: "5" },
     { name: "고로", image: "images/character/Gorou.webp", tier: "4" },
     { name: "토마", image: "images/character/Thoma.webp", tier: "4" },
     { name: "산고노미야 코코미", image: "images/character/Sangonomiya_Kokomi.webp", tier: "5" },
